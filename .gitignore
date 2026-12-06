@@ -60,3 +60,9 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# App bundle from build-app.sh
+build/
+
+# macOS
+.DS_Store

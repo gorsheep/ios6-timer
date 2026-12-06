@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ios6-timer}",
+            "name": "Debug SiriTimer",
+            "target": "SiriTimer",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug SiriTimer"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:ios6-timer}",
+            "name": "Release SiriTimer",
+            "target": "SiriTimer",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release SiriTimer"
+        }
+    ]
+}
